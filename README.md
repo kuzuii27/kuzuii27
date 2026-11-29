@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Kuzui R. Santillan (Kuzuii) 👋</h1>
+<h1 align="center">Hi, I'm Kuzui R. Santillan 👋</h1>
 <p align="center"><b>Full-stack .NET developer · GPS/IoT integrations</b><br>
 Practical software for real-world operations: from GPS fleets to field photo capture.<br>
 📍 Metro Manila, Philippines</p>
